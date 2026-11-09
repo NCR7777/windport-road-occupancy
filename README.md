@@ -174,5 +174,4 @@ Code: MIT License (`LICENSE`). Data (the derived road networks in `data/networks
 `LICENSE-data`. The OpenStreetMap extracts in `data/osm/`: © OpenStreetMap contributors, Open Data Commons Open Database
 License 1.0. Copyright 2026 the authors. Please cite the paper (`CITATION.cff`).
 
-Repository: https://github.com/NCR7777/windport-road-occupancy. On acceptance of the paper the accompanying version will be
-archived in Zenodo; its DOI will be given here.
+Repository: https://github.com/NCR7777/windport-road-occupancy.

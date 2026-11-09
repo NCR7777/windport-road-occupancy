@@ -34,7 +34,6 @@ license:
   - CC-BY-4.0    # derived road networks, parameter register and result data (LICENSE-data)
   - ODbL-1.0     # OpenStreetMap extracts in data/osm/ (data/osm/README.md)
 repository-code: "https://github.com/NCR7777/windport-road-occupancy"
-# doi: the DOI of the Zenodo archive of the accompanying version, on acceptance of the paper
 keywords:
   - offshore wind
   - marshalling port

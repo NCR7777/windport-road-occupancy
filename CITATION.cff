@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the paper."
-title: "windport-road-occupancy: code and data of 'Road occupancy in offshore wind monopile load-out: capacity bounds and fleet–infrastructure co-design'"
+title: "windport-road-occupancy: code and data of 'Capacity bounds and joint design for offshore wind monopile load-out under road occupancy'"
 authors:
   - family-names: Na
     given-names: Chunrui
@@ -45,8 +45,8 @@ keywords:
   - load-out window
   - site screening
 preferred-citation:
-  type: unpublished
-  title: "Road occupancy in offshore wind monopile load-out: capacity bounds and fleet–infrastructure co-design"
+  type: article
+  title: "Capacity bounds and joint design for offshore wind monopile load-out under road occupancy"
   authors:
     - family-names: Na
       given-names: Chunrui
@@ -68,5 +68,9 @@ preferred-citation:
     - family-names: Song
       given-names: Chengjing
       orcid: "https://orcid.org/0009-0003-9279-437X"
-  notes: "manuscript submitted to Ocean Engineering"
-  year: 2026
+  journal: "Ocean Engineering"
+  volume: 375
+  start: 129773  # article number
+  year: 2027
+  month: 2
+  doi: "10.1016/j.oceaneng.2026.129773"

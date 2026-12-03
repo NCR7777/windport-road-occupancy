@@ -2,12 +2,12 @@
 
 Code, data and results of the paper
 
-> **Road occupancy in offshore wind monopile load-out: capacity bounds and fleet–infrastructure co-design**
+> **Capacity bounds and joint design for offshore wind monopile load-out under road occupancy**
 > Chunrui Na, Qing Wang, Jingzheng Yao, Xiao Han, Yuntao Zhang, Kun Ma, Chengjing Song
 > College of Shipbuilding Engineering, Harbin Engineering University; School of Civil and Environmental Engineering,
 > Nanyang Technological University; Yantai Research Institute, Harbin Engineering University; College of Computer Science
 > and Technology, Harbin Engineering University; Department of Electronics and Telecommunications, Politecnico di Torino.
-> Manuscript submitted to *Ocean Engineering*.
+> *Ocean Engineering* 375 (2027), article 129773. https://doi.org/10.1016/j.oceaneng.2026.129773
 
 At an offshore wind marshalling port, self-propelled modular transporters (SPMT sets) carry monopiles from the storage area
 to the quay, where the installation vessel's crane lifts them on board within a load-out window. Where the haul path
@@ -172,6 +172,8 @@ corresponding test is skipped (RECOMPUTE.md).
 Code: MIT License (`LICENSE`). Data (the derived road networks in `data/networks/`, the parameter register in
 `data/register/` and the result data in `results/`): Creative Commons Attribution 4.0 International, full legal text in
 `LICENSE-data`. The OpenStreetMap extracts in `data/osm/`: © OpenStreetMap contributors, Open Data Commons Open Database
-License 1.0. Copyright 2026 the authors. Please cite the paper (`CITATION.cff`).
+License 1.0. Copyright 2026 the authors. Please cite the paper (`CITATION.cff`):
+
+> Na, C., Wang, Q., Yao, J., Han, X., Zhang, Y., Ma, K., Song, C., 2027. Capacity bounds and joint design for offshore wind monopile load-out under road occupancy. Ocean Eng. 375, 129773. https://doi.org/10.1016/j.oceaneng.2026.129773.
 
 Repository: https://github.com/NCR7777/windport-road-occupancy.
